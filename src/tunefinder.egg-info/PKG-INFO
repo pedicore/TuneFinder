@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: tunefinder
+Version: 0.1.0
+Summary: Desktop music search and recognition application
+Requires-Python: >=3.11
