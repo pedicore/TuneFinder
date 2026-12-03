@@ -1,0 +1,90 @@
+QMainWindow {
+    background-color: #040808;
+}
+
+QWidget {
+    font-family: "Segoe UI";
+    color: #F2F3FA;
+    font-size: 14px;
+}
+
+#sidebar-frame {
+    background-color: #3B3E71;
+    border-radius: 12px;
+}
+
+#content-widget-frame {
+    background-color: #040808;
+}
+
+#sidebar-header {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F2F3FA;
+    padding: 12px;
+    border-bottom: 1px solid #50547F;
+}
+#sidebar-separator {
+    background-color: #50547F;
+    border: none;
+}
+
+QPushButton {
+    background-color: #969BFF;
+    color: #040808;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #B2B6FF;
+}
+
+QPushButton:pressed {
+    background-color: #797FD9;
+}
+
+QPushButton:disabled {
+    background-color: #191D2D;
+    color: #A5A9C4;
+}
+
+#sidebar-frame QPushButton {
+    background-color: transparent;
+    color: #F2F3FA;
+    text-align: left;
+    padding: 12px;
+    font-weight: normal;
+}
+
+#sidebar-frame QPushButton:hover {
+    background-color: #50547F;
+}
+
+#sidebar-frame QPushButton:checked {
+    background-color: #969BFF;
+    color: #040808;
+}
+
+QLineEdit {
+    background-color: #191D2D;
+    color: #F2F3FA;
+    border: 1px solid #50547F;
+    border-radius: 8px;
+    padding: 10px;
+    selection-background-color: #969BFF;
+    selection-color: #040808;
+}
+
+QLineEdit:focus {
+    border: 1px solid #969BFF;
+}
+
+QToolTip {
+    background-color: #191D2D;
+    color: #F2F3FA;
+    border: 1px solid #50547F;
+    padding: 6px;
+}
