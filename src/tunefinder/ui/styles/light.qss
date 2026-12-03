@@ -1,0 +1,19 @@
+QMainWindow {
+    background-color: #F5F5F8;
+}
+
+QWidget {
+    color: #171820;
+}
+
+QPushButton {
+    background-color: #8B5CF6;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+QLineEdit {
+    background-color: #FFFFFF;
+    color: #171820;
+}
